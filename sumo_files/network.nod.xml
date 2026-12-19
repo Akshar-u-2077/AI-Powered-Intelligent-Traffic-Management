@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <!-- Signalized Four-Way Intersections (300m apart along East-West arterial) -->
+    <node id="J_A" x="0.0" y="0.0" type="traffic_light" tl="J_A" tlType="static"/>
+    <node id="J_B" x="300.0" y="0.0" type="traffic_light" tl="J_B" tlType="static"/>
+
+    <!-- Junction A External Boundary Nodes (200m approach arms) -->
+    <node id="N_A" x="0.0" y="200.0" type="priority"/>
+    <node id="S_A" x="0.0" y="-200.0" type="priority"/>
+    <node id="W_A" x="-200.0" y="0.0" type="priority"/>
+
+    <!-- Junction B External Boundary Nodes (200m approach arms) -->
+    <node id="N_B" x="300.0" y="200.0" type="priority"/>
+    <node id="S_B" x="300.0" y="-200.0" type="priority"/>
+    <node id="E_B" x="500.0" y="0.0" type="priority"/>
+</nodes>

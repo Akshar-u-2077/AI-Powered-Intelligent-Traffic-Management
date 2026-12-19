@@ -1,0 +1,5 @@
+direction,vehicle_count,avg_waiting_time_sec,queue_length,observation_interval_sec
+North,8,7,1,300
+South,6,5,1,300
+East,9,8,2,300
+West,5,4,0,300

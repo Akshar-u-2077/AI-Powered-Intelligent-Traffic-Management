@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<connections xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/connections_file.xsd">
+    <!-- ==================== JUNCTION A (J_A) ==================== -->
+    <!-- From North (N_A_to_J_A): Right->West, Straight->South, Left->East(J_B) -->
+    <connection from="N_A_to_J_A" to="J_A_to_W_A" fromLane="0" toLane="0"/>
+    <connection from="N_A_to_J_A" to="J_A_to_S_A" fromLane="0" toLane="0"/>
+    <connection from="N_A_to_J_A" to="J_A_to_S_A" fromLane="1" toLane="1"/>
+    <connection from="N_A_to_J_A" to="J_A_to_J_B" fromLane="1" toLane="1"/>
+
+    <!-- From South (S_A_to_J_A): Right->East(J_B), Straight->North, Left->West -->
+    <connection from="S_A_to_J_A" to="J_A_to_J_B" fromLane="0" toLane="0"/>
+    <connection from="S_A_to_J_A" to="J_A_to_N_A" fromLane="0" toLane="0"/>
+    <connection from="S_A_to_J_A" to="J_A_to_N_A" fromLane="1" toLane="1"/>
+    <connection from="S_A_to_J_A" to="J_A_to_W_A" fromLane="1" toLane="1"/>
+
+    <!-- From West (W_A_to_J_A): Right->South, Straight->East(J_B), Left->North -->
+    <connection from="W_A_to_J_A" to="J_A_to_S_A" fromLane="0" toLane="0"/>
+    <connection from="W_A_to_J_A" to="J_A_to_J_B" fromLane="0" toLane="0"/>
+    <connection from="W_A_to_J_A" to="J_A_to_J_B" fromLane="1" toLane="1"/>
+    <connection from="W_A_to_J_A" to="J_A_to_N_A" fromLane="1" toLane="1"/>
+
+    <!-- From Connecting Road Eastbound-Reverse (J_B_to_J_A): Right->North, Straight->West, Left->South -->
+    <connection from="J_B_to_J_A" to="J_A_to_N_A" fromLane="0" toLane="0"/>
+    <connection from="J_B_to_J_A" to="J_A_to_W_A" fromLane="0" toLane="0"/>
+    <connection from="J_B_to_J_A" to="J_A_to_W_A" fromLane="1" toLane="1"/>
+    <connection from="J_B_to_J_A" to="J_A_to_S_A" fromLane="1" toLane="1"/>
+
+    <!-- ==================== JUNCTION B (J_B) ==================== -->
+    <!-- From North (N_B_to_J_B): Right->West(J_A), Straight->South, Left->East -->
+    <connection from="N_B_to_J_B" to="J_B_to_J_A" fromLane="0" toLane="0"/>
+    <connection from="N_B_to_J_B" to="J_B_to_S_B" fromLane="0" toLane="0"/>
+    <connection from="N_B_to_J_B" to="J_B_to_S_B" fromLane="1" toLane="1"/>
+    <connection from="N_B_to_J_B" to="J_B_to_E_B" fromLane="1" toLane="1"/>
+
+    <!-- From South (S_B_to_J_B): Right->East, Straight->North, Left->West(J_A) -->
+    <connection from="S_B_to_J_B" to="J_B_to_E_B" fromLane="0" toLane="0"/>
+    <connection from="S_B_to_J_B" to="J_B_to_N_B" fromLane="0" toLane="0"/>
+    <connection from="S_B_to_J_B" to="J_B_to_N_B" fromLane="1" toLane="1"/>
+    <connection from="S_B_to_J_B" to="J_B_to_J_A" fromLane="1" toLane="1"/>
+
+    <!-- From Connecting Road Eastbound (J_A_to_J_B): Right->South, Straight->East, Left->North -->
+    <connection from="J_A_to_J_B" to="J_B_to_S_B" fromLane="0" toLane="0"/>
+    <connection from="J_A_to_J_B" to="J_B_to_E_B" fromLane="0" toLane="0"/>
+    <connection from="J_A_to_J_B" to="J_B_to_E_B" fromLane="1" toLane="1"/>
+    <connection from="J_A_to_J_B" to="J_B_to_N_B" fromLane="1" toLane="1"/>
+
+    <!-- From East (E_B_to_J_B): Right->North, Straight->West(J_A), Left->South -->
+    <connection from="E_B_to_J_B" to="J_B_to_N_B" fromLane="0" toLane="0"/>
+    <connection from="E_B_to_J_B" to="J_B_to_J_A" fromLane="0" toLane="0"/>
+    <connection from="E_B_to_J_B" to="J_B_to_J_A" fromLane="1" toLane="1"/>
+    <connection from="E_B_to_J_B" to="J_B_to_S_B" fromLane="1" toLane="1"/>
+</connections>

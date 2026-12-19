@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --canvas: #F4F6F8;
+    --surface: #FFFFFF;
+    --border: #E3E8EE;
+    --ink: #14213D;
+    --slate: #5B6B7F;
+    --primary: #2F4F80;
+    --primary-tint: #E8EEF7;
+    --teal: #0F766E;
+    --amber: #B45309;
+    --red: #B91C1C;
+}
+
+html, body, .stApp {
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-variant-numeric: tabular-nums;
+}
+
+.block-container {
+    padding-top: 24px;
+    padding-bottom: 32px;
+    max-width: 1200px;
+}
+
+.eng-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.eng-kicker {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--slate);
+    margin-bottom: 4px;
+}
+
+.eng-value {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+}
+
+.eng-sub {
+    font-size: 12px;
+    color: var(--slate);
+    margin-top: 4px;
+}
+
+.status-pill {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.stButton > button, .stDownloadButton > button {
+    height: 38px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+div[data-testid="stMetric"] {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 16px;
+}

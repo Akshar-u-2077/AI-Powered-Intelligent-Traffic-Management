@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/edges_file.xsd">
+    <!-- Connecting Bidirectional Arterial Road (300m, 2 lanes per direction, 50 km/h) -->
+    <edge id="J_A_to_J_B" from="J_A" to="J_B" numLanes="2" speed="13.89" priority="3"/>
+    <edge id="J_B_to_J_A" from="J_B" to="J_A" numLanes="2" speed="13.89" priority="3"/>
+
+    <!-- Junction A Entry Roads -->
+    <edge id="N_A_to_J_A" from="N_A" to="J_A" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="S_A_to_J_A" from="S_A" to="J_A" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="W_A_to_J_A" from="W_A" to="J_A" numLanes="2" speed="13.89" priority="3"/>
+
+    <!-- Junction A Exit Roads -->
+    <edge id="J_A_to_N_A" from="J_A" to="N_A" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="J_A_to_S_A" from="J_A" to="S_A" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="J_A_to_W_A" from="J_A" to="W_A" numLanes="2" speed="13.89" priority="3"/>
+
+    <!-- Junction B Entry Roads -->
+    <edge id="N_B_to_J_B" from="N_B" to="J_B" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="S_B_to_J_B" from="S_B" to="J_B" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="E_B_to_J_B" from="E_B" to="J_B" numLanes="2" speed="13.89" priority="3"/>
+
+    <!-- Junction B Exit Roads -->
+    <edge id="J_B_to_N_B" from="J_B" to="N_B" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="J_B_to_S_B" from="J_B" to="S_B" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="J_B_to_E_B" from="J_B" to="E_B" numLanes="2" speed="13.89" priority="3"/>
+</edges>
